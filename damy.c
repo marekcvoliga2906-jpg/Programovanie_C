@@ -47,7 +47,7 @@ static int hladaj_rekurzivne(
         if (je_bezpecne(stlpce, riadok, s)) {
             stlpce[riadok] = s;
             hladaj_rekurzivne(stlpce, riadok + 1, spracuj, kontext, pocet_rieseni, zastavit);
-            stlpce[riadok] = -1; /* obnova stavu pri návrate z rekurzie */
+            stlpce[riadok] = -1; 
 
             if (*zastavit) {
                 break;
