@@ -42,7 +42,7 @@ static int spracuj_riesenie(const int stlpce[VELKOST], size_t index_riesenia, vo
         if (!vypis_sachovnicu(stlpce, 0)) {
             vystup->chyba_zapisu = 1;
         }
-        return 0; /* po prvom riešení okamžite ukončíme hľadanie */
+        return 0; 
     }
 
     if (vystup->rezim == REZIM_ALL) {
